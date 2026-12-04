@@ -76,3 +76,7 @@ Easter egg
 In service mode with fire button pressed enter the following sequence:
 `5xR 6xL 3xR 7xLz`.
 [Source](https://github.com/mamedev/mame/blob/a32810d97465ae077ece35984a98a92abbf3462f/src/mame/drivers/galaga.cpp#L555-L559)
+
+## High-score technical documentation
+
+See the [per-game technical documents](docs/highscores/README.md) for memory profiles, implementation details and the validation status of each game.
